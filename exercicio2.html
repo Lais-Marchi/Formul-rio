@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 2 - Ficha Médica</title>
+</head>
+<body>
+
+    <h1>Ficha Médica</h1>
+
+    <form action="/processar" method="POST">
+        
+        <p>
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" required>
+        </p>
+
+        <p>
+            <label for="data_nasc">Data de Nascimento:</label><br>
+            <input type="date" id="data_nasc" name="data_nasc">
+        </p>
+
+        <p>
+            Possui Convênio? 
+            <input type="radio" id="conv_sim" name="convenio" value="sim"> <label for="conv_sim">S</label>
+            <input type="radio" id="conv_nao" name="convenio" value="nao"> <label for="conv_nao">N</label>
+            <br>
+            <label for="qual_conv">Qual?</label>
+            <input type="text" id="qual_conv" name="qual_convenio">
+        </p>
+
+        <p>
+            <label for="sangue">Tipo Sanguíneo:</label>
+            <select id="sangue" name="tipo_sangue">
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+            </select>
+        </p>
+
+        <p>
+            Fumante? 
+            <input type="radio" id="fuma_s" name="fumante" value="sim"> <label for="fuma_s">S</label>
+            <input type="radio" id="fuma_n" name="fumante" value="nao"> <label for="fuma_n">N</label>
+        </p>
+
+        <p>
+            Possui alergia? 
+            <input type="radio" id="alergia_s" name="alergia" value="sim"> S 
+            <input type="radio" id="alergia_n" name="alergia" value="nao"> N
+            <br>
+            <label for="qual_alergia">Qual?</label>
+            <input type="text" id="qual_alergia" name="qual_alergia">
+        </p>
+
+        <p>
+            Toma algum medicamento? 
+            <input type="radio" id="med_s" name="medicamento" value="sim"> S 
+            <input type="radio" id="med_n" name="medicamento" value="nao"> N
+            <br>
+            <label for="qual_med">Qual?</label>
+            <input type="text" id="qual_med" name="qual_medicamento">
+        </p>
+
+        <p>
+            Consome bebida alcoólica? 
+            <input type="radio" id="alc_s" name="alcool" value="sim"> <label for="alc_s">S</label>
+            <input type="radio" id="alc_n" name="alcool" value="nao"> <label for="alc_n">N</label>
+        </p>
+
+        <p>
+            <label for="contato">Contato (Telefone):</label><br>
+            <input type="tel" id="contato" name="contato" placeholder="(00) 00000-0000">
+        </p>
+
+        <hr>
+        <button type="submit">Enviar Dados</button>
+        <button type="reset">Limpar Tudo</button>
+
+    </form>
+
+</body>
+</html>
